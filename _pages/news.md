@@ -5,6 +5,15 @@ title: "News"
 
 {% include base_path %}
 
+## Girls'Day 2027 
+
+Next year's Girls'Day is happening on the 22nd of April 2027! It's a nationwide career-orientation project 
+encouraging girls to explore careers beyond traditional gender roles. If you are working in a field 
+composed of 40% women or less and would like to participate, you can find more information
+[here](https://www.girls-day.de/unternehmen-institutionen/wie-mitmachen/angebot-eintragen). 
+<br>
+<br>
+
 ## Press Release of the Schering Foundation 
 
 ![schering_fellows](/images/schering_fellowship.jpg)
